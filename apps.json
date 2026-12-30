@@ -1,4 +1,4 @@
-[{"version":"3.12","code":24,"file":"Browser-3.12.apk","size":811768,"sha256":"2147dbd33f12f691160f491f52bea83b878454686ea5c0937e8bf87397df4117","package":"local.fyt.kermo.web","name":"Браузер","least":0},
+[{"version":"3.13","code":25,"file":"Browser-3.13.apk","size":815864,"sha256":"767e7d6f5422b877ef1ec09799701f7d9d93dad09efbcb9eb7dbb42d01713810","package":"local.fyt.kermo.web","name":"Браузер","least":0},
 {"version":"1.8","code":9,"file":"Telegram-1.8.apk","size":8772863,"sha256":"1a0b990a7bd73a07ba0872733f954a22b25a326159bb4d6cb5b34f58c4c0ed96","package":"local.fyt.kermo.telegram","name":"Телеграм","least":2},
 {"version":"1.9","code":10,"file":"Maps-1.9.apk","size":87670967,"sha256":"ef832bf3d93cb908e1cada9128158ae658b49791f5336c613f80f382c9443147","package":"local.fyt.kermo.maps","name":"Карти","least":0,"parts":10},
 {"version":"4.8.4","code":76,"file":"Aurora-4.8.4.apk","size":9360088,"sha256":"fd9c75d90d0f4a7c132b9b4a5a2cf1992a45e03b8d8ff988b7dcfbc0db2c4d11","package":"com.aurora.store","name":"Aurora Store","least":0},
